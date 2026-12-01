@@ -1,26 +1,37 @@
-# Hey, I'm Viren 👋 
+# Hi, I'm Viren 👋
 
-## About me
-I'm a Software Engineer with a versatile background that is primarily composed of full-stack web development, machine learning, and data science experience. Outside of work, I am also the President of my local Toastmasters club and do some modeling/acting gigs on the side as well. Some of my hobbies/interests include playing sports (soccer, basketball, swimming, tennis, pickleball, badminton), cooking, reading, traveling, listening to music, watching TV, and hanging out with friends and family.
+I'm an M.S. Machine Learning student at **Carnegie Mellon University** and a graduate student researcher in the **Human Sensing Laboratory**. I build ML systems that hold up outside the notebook, with a focus on LLM evaluation, computer vision and AI for hardware design.
 
-## Get in touch :coffee:
+### Now
 
-- [Personal Website](https://viren-velacheri.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/virenvelacheri)
-- [Instagram](https://www.instagram.com/virenvelacheri/)
-- [Facebook](https://www.facebook.com/profile.php?id=100011326545433)
+- 🔬 **Research:** Measuring how large language models internally represent positions on social and political issues (Human Sensing Lab, CMU)
+- 🎓 **Studying:** M.S. in Machine Learning at CMU, graduating December 2027
 
-<!--
-**viren-velacheri/viren-velacheri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-<a href="https://linkedin.com/in/linkedin.com/in/virenvelacheri/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/virenvelacheri/" height="30" width="40" /></a>
-Here are some ideas to get you started:
+### Recently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏀 **Founding Engineer at [Paloa](https://paloa.ai/):** Built a VLM-first basketball film pipeline for player identification, box scores and shot detection. Raised shot-detection accuracy from 79% to 87% with QLoRA fine-tuning.
+- 🔌 **Co-Founder of SiliconMCP (formerly LoopCell):** Built Model Context Protocol infrastructure and evaluation for LLM-generated SystemVerilog and agentic RTL design.
+- 💼 **Software Engineer at [Cvent](https://www.cvent.com/):** Four years across full-stack features, cross-service performance work and production monitoring.
+- 🎓 **B.S. in Computer Science (Honors), UT Austin**, summa cum laude
+
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Mealee**](https://github.com/viren-velacheri/Mealee) | HackCMU 2026. An iOS game that turns a photo of your meal into a fighter whose stats come from its nutrients. | SwiftUI, FastAPI, YOLO, Redis |
+| [**SuperTuxKart AI**](https://github.com/viren-velacheri/Neural_Networks_Final_Project) | A vision-based agent that plays 2v2 ice hockey by locating the puck in each game frame. | PyTorch, CNNs |
+| [**Tweet NER**](https://github.com/viren-velacheri/NLP_FINAL_PROJECT) | A BERT-based named entity recognizer for noisy Twitter text. | PyTorch, BERT |
+| [**Pitch Prediction**](https://github.com/viren-velacheri/Data_Mining_Final_Project) | Classifying baseball pitch types from release speed, spin rate and more. The final SVM reached 93% accuracy. | scikit-learn |
+| [**Koko Wants A Home**](https://github.com/viren-velacheri/KWAH) | A mobile-friendly dog adoption site for the Austin Animal Center, with saved searches and email alerts. | Node.js, MongoDB |
+
+### Tools I use most
+
+`Python` `PyTorch` `Hugging Face` `YOLO` `LoRA/QLoRA` `FastAPI` `TypeScript` `React` `Node.js` `Java` `Spring Boot` `SQL` `Docker` `AWS`
+
+### Outside of work
+
+I'm a past Toastmasters Area Director and club President, and I serve on the board of Learning Bridge TX, a nonprofit supporting foster care and unhoused youth. I also love sports, cooking, reading and traveling.
+
+### Get in touch
+
+[Website](https://viren-velacheri.github.io/) · [LinkedIn](https://www.linkedin.com/in/virenvelacheri/) · [Email](mailto:viren.velacheri@gmail.com)
